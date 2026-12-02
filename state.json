@@ -1,6 +1,7 @@
 {
   "initialized": true,
   "seen": [
+    "https://portwatch-vi.xyz/news/2026-12-01-take-two-dmca-victory",
     "https://portwatch-vi.xyz/news/2026-11-29-portwatch-lab",
     "https://portwatch-vi.xyz/news/2026-11-27-belobug-dmca",
     "https://portwatch-vi.xyz/news/2026-11-26-multiplayer-running",
@@ -432,9 +433,20 @@
   ],
   "dmca": [
     "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md",
-    "https://github.com/github/dmca/blob/master/2026/11/2026-11-18-take-two-4.md"
+    "https://github.com/github/dmca/blob/master/2026/11/2026-11-18-take-two-4.md",
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two.md",
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-2.md",
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-3.md",
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-4.md",
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-5.md",
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md",
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-7.md",
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-8.md",
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-9.md",
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-10.md",
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-11.md"
   ],
   "exeStatus": "released",
   "pendingCandidates": [],
-  "digestDate": "2026-12-01"
+  "digestDate": "2026-12-02"
 }
